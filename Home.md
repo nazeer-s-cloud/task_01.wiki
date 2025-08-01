@@ -1,12 +1,13 @@
 # **✅GitHub**
 GitHub is a web-based platform built around **Git**, a version control system. It helps developers:
 
-* **Collaborate ** on projects
+* __Collaborate __ on projects
 * **Track changes** in code over time
 * **Manage contributions** from multiple people
 * Host and share open-source or private repositories
 
    > A **repository (repo)** is a project folder that contains code, documentation, and tracking tools like issues and pull requests.
+
 
 # **🔁Fork**
 A **fork** is a personal copy of someone else's GitHub repository.
@@ -17,6 +18,7 @@ A **fork** is a personal copy of someone else's GitHub repository.
 
    > 🔧 Example: You find a bug in someone’s project. You fork it, fix the bug in your version, and propose the fix.
 
+
 # **📬 Pull Request (PR)**
 A **pull request** is a way to propose changes to a repository.
 
@@ -24,6 +26,7 @@ A **pull request** is a way to propose changes to a repository.
 * Maintainers review the request, discuss it, request changes, or approve and merge it.
 
    > 🛠️ It’s the core tool for **code review and collaboration.**
+
 
 # **📚 Wiki Feature**
 GitHub’s **wiki** lets you create and maintain **documentation** directly within your repo.
