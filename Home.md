@@ -1,7 +1,7 @@
 # **✅GitHub**
 GitHub is a web-based platform built around **Git**, a version control system. It helps developers:
 
-- ** Collaborate ** on projects
+- Collaborate on projects
 - **Track changes** in code over time
 - **Manage contributions** from multiple people
 - Host and share open-source or private repositories
